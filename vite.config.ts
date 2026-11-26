@@ -7,6 +7,9 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 8734,
     allowedHosts: [
+      'designyoutlet.com',
+      'www.designyoutlet.com',
+      '.designyoutlet.com',
       'designy.cyberpunk.co.in',
       '.cyberpunk.co.in',
       'localhost',
